@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Merhaba, ben Göktuğ
 
-<!--
-**AGoktugylmz/AGoktugylmz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Backend Developer | ☕ Java & Kotlin | 🌱 Spring Boot | 🐘 PostgreSQL | 📩 RabbitMQ
 
-Here are some ideas to get you started:
+Ben bir **Bilgisayar Mühendisiyim** ve ağırlıklı olarak backend geliştirme üzerine çalışıyorum.  
+Kurumsal ve açık kaynak projelerde **temiz kod**, **test odaklı geliştirme** ve **sürdürülebilir mimari** benim önceliğim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Teknolojiler ve Araçlar
+- **Backend:** Java, Kotlin, Spring Boot, Maven, Gradle  
+- **Database:** PostgreSQL, Redis  
+- **Messaging:** RabbitMQ  
+- **Containerization:** Docker, Docker Compose  
+- **Testing:** JUnit, Mockito  
+- **Version Control:** Git, GitHub, GitLab  
+
+---
+
+## 📂 Öne Çıkan Projeler
+| Proje | Açıklama | Teknolojiler |
+|-------|----------|--------------|
+| 🚗 MyFleet | Araç yönetim platformu (örnek proje) | Spring Boot, PostgreSQL |
+| 💬 Notification Service | Bildirim yönetimi (Email & SMS) | RabbitMQ, Spring Boot |
+
+> ⚠️ Not: Şirket projelerim GitLab üzerinde özel (private) tutuluyor, bu repolar örnek ve açık kaynak amaçlıdır.
+
+---
+
+## 📫 Bana Ulaş
+- **LinkedIn:** [linkedin.com/in/ylmzzgoktug](https://linkedin.com/in/ylmzzgoktug)  
+- **E-posta:** goktug.yilmaz@example.com  
+
+---
+
+⭐ Amacım, her projede **temiz, sürdürülebilir ve test odaklı backend sistemleri** tasarlamak.
